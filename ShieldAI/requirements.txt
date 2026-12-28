@@ -1,0 +1,8 @@
+# Web API backend (sheild.py)
+Flask
+Flask-Cors
+requests
+
+# Standalone voice-to-text script (voice)
+SpeechRecognition
+PyAudio
